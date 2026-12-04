@@ -7,11 +7,10 @@ YouTube Link: [Add video link here]
 This project analyzes a shipping and delivery dataset containing 5,000 shipment records. The analysis looks at carrier performance, warehouse delivery performance, monthly late deliveries, and freight refunds.
 
 ## How to Run
-1. Make sure Python is installed.
-2. Install the required packages:
+1. Install the required packages:
    pip install pandas matplotlib
-3. Open the project folder in VS Code.
-4. Run the Python script:
+2. Open the project folder in VS Code.
+3. Run the Python script:
    py capstone.py
 
 ## Project Files
